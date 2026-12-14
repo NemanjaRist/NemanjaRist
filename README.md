@@ -1,16 +1,32 @@
-## Hi there 👋
+# Nemanja Ristic
 
-<!--
-**NemanjaRist/NemanjaRist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Developer | Java & Spring Boot
 
-Here are some ideas to get you started:
+Software developer focused on backend engineering,
+REST APIs, database systems and scalable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Backend:** Java, Spring Boot, Spring MVC, Spring Security,
+  PHP, Laravel
+- **Databases:** PostgreSQL, MySQL, JDBC, Hibernate, JPA
+- **Programming:** Java, Python, JavaScript, SQL
+- **Tools:** Git, Docker, Maven, Postman, Swagger/OpenAPI
+- **Testing:** JUnit, Mockito
+- **Currently exploring:** AI Engineering, LLM integration,
+  RAG, AI Agents and MCP
+
+## Education & Training
+
+- EPAM Java Fundamentals Program
+- Computer Engineering — VIŠER, Belgrade
+
+## EPAM AutoCode — Development Activity
+
+Development activity collected from EPAM's GitLab platform
+using a custom Python REST API integration.
+
+![EPAM Activity](assets/epam-contributions.svg)
+
+The graph represents recorded GitLab events, not individual
+commits. No source code or repository details are included.
