@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220">
 <rect width="820" height="220" rx="10" fill="#0d1117"/>
 <g font-family="Arial, sans-serif" fill="#e6edf3">
-<text x="20" y="28" font-size="18" font-weight="bold">EPAM AutoCode Activity</text>
-<text x="20" y="50" font-size="12">169 recorded events | 31 active days</text>
+<text x="20" y="28" font-size="18" font-weight="bold">GitLab Development Activity</text>
+<text x="20" y="50" font-size="12">228 recorded events | 52 active days</text>
 <text x="35" y="72" font-size="10">Dec</text>
 <rect x="35" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-15: 0 events</title></rect>
 <rect x="35" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-16: 0 events</title></rect>
@@ -265,7 +265,7 @@
 <rect x="525" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-22: 0 events</title></rect>
 <rect x="525" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-23: 0 events</title></rect>
 <rect x="539" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-24: 0 events</title></rect>
-<rect x="539" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-08-25: 4 events</title></rect>
+<rect x="539" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-08-25: 5 events</title></rect>
 <rect x="539" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-26: 0 events</title></rect>
 <rect x="539" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-08-27: 3 events</title></rect>
 <rect x="539" y="136" width="11" height="11" rx="2" fill="#39d353"><title>2026-08-28: 13 events</title></rect>
@@ -318,15 +318,15 @@
 <rect x="637" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-12: 0 events</title></rect>
 <rect x="637" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-13: 4 events</title></rect>
 <rect x="637" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-14: 0 events</title></rect>
-<rect x="637" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-15: 0 events</title></rect>
+<rect x="637" y="122" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-15: 2 events</title></rect>
 <rect x="637" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-16: 0 events</title></rect>
 <rect x="637" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-17: 0 events</title></rect>
 <rect x="637" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-18: 0 events</title></rect>
-<rect x="651" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-19: 0 events</title></rect>
-<rect x="651" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-20: 0 events</title></rect>
-<rect x="651" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-21: 0 events</title></rect>
-<rect x="651" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-22: 0 events</title></rect>
-<rect x="651" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-23: 0 events</title></rect>
+<rect x="651" y="80" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-19: 4 events</title></rect>
+<rect x="651" y="94" width="11" height="11" rx="2" fill="#0e4429"><title>2026-10-20: 2 events</title></rect>
+<rect x="651" y="108" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-21: 4 events</title></rect>
+<rect x="651" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-22: 4 events</title></rect>
+<rect x="651" y="136" width="11" height="11" rx="2" fill="#006d32"><title>2026-10-23: 4 events</title></rect>
 <rect x="651" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-24: 0 events</title></rect>
 <rect x="651" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-25: 0 events</title></rect>
 <rect x="665" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-26: 0 events</title></rect>
@@ -337,17 +337,17 @@
 <rect x="665" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-10-31: 0 events</title></rect>
 <text x="665" y="72" font-size="10">Nov</text>
 <rect x="665" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-01: 0 events</title></rect>
-<rect x="679" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-02: 0 events</title></rect>
-<rect x="679" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-03: 0 events</title></rect>
-<rect x="679" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-04: 0 events</title></rect>
-<rect x="679" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-05: 0 events</title></rect>
-<rect x="679" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-06: 0 events</title></rect>
+<rect x="679" y="80" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-02: 2 events</title></rect>
+<rect x="679" y="94" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-03: 2 events</title></rect>
+<rect x="679" y="108" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-04: 2 events</title></rect>
+<rect x="679" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-05: 4 events</title></rect>
+<rect x="679" y="136" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-06: 4 events</title></rect>
 <rect x="679" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-07: 0 events</title></rect>
 <rect x="679" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-08: 0 events</title></rect>
 <rect x="693" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-09: 0 events</title></rect>
 <rect x="693" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-10: 0 events</title></rect>
-<rect x="693" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-11: 0 events</title></rect>
-<rect x="693" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-12: 0 events</title></rect>
+<rect x="693" y="108" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-11: 2 events</title></rect>
+<rect x="693" y="122" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-12: 2 events</title></rect>
 <rect x="693" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-13: 0 events</title></rect>
 <rect x="693" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-14: 0 events</title></rect>
 <rect x="693" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-15: 0 events</title></rect>
@@ -356,20 +356,20 @@
 <rect x="707" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-18: 0 events</title></rect>
 <rect x="707" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-19: 0 events</title></rect>
 <rect x="707" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-20: 0 events</title></rect>
-<rect x="707" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-21: 0 events</title></rect>
+<rect x="707" y="150" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-21: 2 events</title></rect>
 <rect x="707" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-22: 0 events</title></rect>
 <rect x="721" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-23: 0 events</title></rect>
-<rect x="721" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-24: 0 events</title></rect>
+<rect x="721" y="94" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-24: 2 events</title></rect>
 <rect x="721" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-25: 0 events</title></rect>
-<rect x="721" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-26: 0 events</title></rect>
-<rect x="721" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-27: 0 events</title></rect>
-<rect x="721" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-28: 0 events</title></rect>
+<rect x="721" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-26: 4 events</title></rect>
+<rect x="721" y="136" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-27: 1 events</title></rect>
+<rect x="721" y="150" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-28: 1 events</title></rect>
 <rect x="721" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-29: 0 events</title></rect>
-<rect x="735" y="80" width="11" height="11" rx="2" fill="#161b22"><title>2026-11-30: 0 events</title></rect>
+<rect x="735" y="80" width="11" height="11" rx="2" fill="#0e4429"><title>2026-11-30: 1 events</title></rect>
 <text x="735" y="72" font-size="10">Dec</text>
-<rect x="735" y="94" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-01: 0 events</title></rect>
+<rect x="735" y="94" width="11" height="11" rx="2" fill="#006d32"><title>2026-12-01: 5 events</title></rect>
 <rect x="735" y="108" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-02: 0 events</title></rect>
-<rect x="735" y="122" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-03: 0 events</title></rect>
+<rect x="735" y="122" width="11" height="11" rx="2" fill="#006d32"><title>2026-12-03: 4 events</title></rect>
 <rect x="735" y="136" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-04: 0 events</title></rect>
 <rect x="735" y="150" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-05: 0 events</title></rect>
 <rect x="735" y="164" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-06: 0 events</title></rect>
@@ -384,5 +384,12 @@
 <text x="7" y="89" font-size="9">Mon</text>
 <text x="7" y="117" font-size="9">Wed</text>
 <text x="7" y="145" font-size="9">Fri</text>
-<text x="20" y="200" font-size="10">2025-12-15 — 2026-12-14 | Source: GitLab Events API</text>
+<text x="665" y="193" font-size="10">Less</text>
+<rect x="695" y="184" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="709" y="184" width="11" height="11" rx="2" fill="#0e4429"/>
+<rect x="723" y="184" width="11" height="11" rx="2" fill="#006d32"/>
+<rect x="737" y="184" width="11" height="11" rx="2" fill="#26a641"/>
+<rect x="751" y="184" width="11" height="11" rx="2" fill="#39d353"/>
+<text x="770" y="193" font-size="10">More</text>
+<text x="20" y="200" font-size="10">2025-12-15 — 2026-12-14 | Sources: EPAM AutoCode and GitLab</text>
 </g></svg>

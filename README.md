@@ -21,12 +21,13 @@ REST APIs, database systems and scalable applications.
 - EPAM Java Fundamentals Program
 - Computer Engineering — VIŠER, Belgrade
 
-## EPAM AutoCode — Development Activity
+## Development Activity — GitLab & EPAM AutoCode
 
-Development activity collected from EPAM's GitLab platform
-using a custom Python REST API integration.
+Combined development activity from EPAM AutoCode and GitLab,
+generated using a custom Python REST API integration.
 
-![EPAM Activity](assets/epam-contributions.svg)
+![GitLab Development Activity](assets/epam-contributions.svg)
 
-The graph represents recorded GitLab events, not individual
-commits. No source code or repository details are included.
+The graph represents recorded GitLab events across both platforms,
+rather than individual commits. No source code, repository details,
+or credentials are included.
